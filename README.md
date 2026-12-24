@@ -36,7 +36,7 @@ Momentum transforms traditional prediction markets by combining social engagemen
 
 ## Live Deployment
 
-### Production URL
+### Previously documented demo URL
   **Live Demo**: [https://momentum-ten-inky.vercel.app/](https://momentum-ten-inky.vercel.app/)
 
 ### Deployed on HeLa Testnet (Chain ID: 666888)
@@ -92,8 +92,8 @@ You can verify these transactions on the [HeLa Block Explorer](https://testnet-b
 
 2. **Configure environment variables:**
    ```bash
-   cp .env.local.example .env.local
-   # Update with your contract addresses and configuration
+    # Configure the local environment and testnet contract addresses.
+   # Do not use real funds or private keys in this prototype.
    ```
 
 3. **Start development server:**
@@ -236,7 +236,7 @@ The application integrates with:
 ### Code Standards
 - **Frontend**: ESLint configuration with TypeScript strict mode
 - **Smart Contracts**: Solidity style guide compliance
-- **Testing**: Minimum 80% code coverage requirement
+- **Testing**: Run the relevant tests; verify coverage separately
 - **Documentation**: Inline comments and README updates
 
 ## Roadmap
@@ -270,7 +270,7 @@ The application integrates with:
 
 ## License
 
-This project is licensed under the MIT License - see the LICENSE file for details.
+The original project documentation identifies an MIT license; confirm the license before redistribution.
 
 ## Acknowledgments
 
